@@ -58,7 +58,7 @@ type HealthcareProfessionalEntity struct {
 	Certifications      *[]string `json:"certifications,omitempty"`
 	Brands              *[]string `json:"brands,omitempty"`
 	Services            *[]string `json:"services,omitempty"`
-	// Spelling of json tag 'specialities' is intentional to match mispelling in Yext API
+	// Spelling of json tag 'specialities' is intentional to match misspelling in Yext API
 	Specialties    *[]string `json:"specialities,omitempty"`
 	Languages      *[]string `json:"languages,omitempty"`
 	Logo           **Photo   `json:"logo,omitempty"`

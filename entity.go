@@ -226,7 +226,7 @@ func rawEntityIsZeroValue(rawEntity interface{}) bool {
 				}
 			}
 			// if this current element isn't zero, slice isn't zero, return false
-			// if this current elemtn IS zero, continue on in the slice
+			// if this current element IS zero, continue on in the slice
 			if isZero == false {
 				return isZero
 			}
