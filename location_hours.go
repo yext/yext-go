@@ -282,7 +282,7 @@ func parseWeekdayAndHoursFromString(str string) (Weekday, string, error) {
 	hoursParts := strings.Split(str, ":")
 
 	if len(hoursParts) != 5 && len(hoursParts) != 2 {
-		return -1, "", fmt.Errorf("Error parsing weekday and hours from string: string in unexpectd format")
+		return -1, "", fmt.Errorf("Error parsing weekday and hours from string: string in unexpected format")
 	}
 	weekdayInt, err := strconv.Atoi(hoursParts[0])
 	if err != nil {

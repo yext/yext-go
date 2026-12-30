@@ -11,7 +11,7 @@ type Comparable interface {
 // Diff calculates the differences between a base Location (a) and a proposed set of changes
 // represented by a second Location (b).  The diffing logic will ignore fields in the proposed
 // Location that aren't set (nil).  This characteristic makes the function ideal for
-// calculting the minimal PUT required to bring an object "up-to-date" via the API.
+// calculating the minimal PUT required to bring an object "up-to-date" via the API.
 //
 // Example:
 //   var (

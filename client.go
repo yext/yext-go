@@ -107,7 +107,7 @@ func NewRawEntityClient(config *Config) *Client {
 }
 
 // TODO: The account (e.g. /v2/account/me/locations) vs raw (e.g. /v2/categories)
-// URL distiction is present in the API.  We currently have the NewXXX and DoXXX
+// URL distinction is present in the API.  We currently have the NewXXX and DoXXX
 // helpers split as well, but that probably isn't necessary.  We could have the
 // services do their own URL path construction (possibly with some helpers in
 // this file)
@@ -338,7 +338,7 @@ func (c *Client) Do(req *http.Request, v interface{}) (*Response, error) {
 type listRetriever func(*ListOptions) (int, int, error)
 
 // listHelper handles all the generic work of making paged requests up until
-// we've recieved the last page of results.
+// we've received the last page of results.
 func listHelper(lr listRetriever, opts *ListOptions) error {
 	var (
 		found, firstReportedTotal, lastReportedTotal int
@@ -372,7 +372,7 @@ func listHelper(lr listRetriever, opts *ListOptions) error {
 type tokenListRetriever func(*ListOptions) (string, error)
 
 // tokenListHelper handles all the generic work of making paged requests up until
-// we've recieved the last page of results via page token.
+// we've received the last page of results via page token.
 func tokenListHelper(lr tokenListRetriever, opts *ListOptions) error {
 	for {
 		nextpagetoken, err := lr(opts)

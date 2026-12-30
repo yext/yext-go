@@ -44,7 +44,7 @@ type FinancialProfessional struct {
 	Brands              *[]string `json:"brands,omitempty"`
 	Products            *[]string `json:"products,omitempty"`
 	Services            *[]string `json:"services,omitempty"`
-	// Spelling of json tag 'specialities' is intentional to match mispelling in Yext API
+	// Spelling of json tag 'specialities' is intentional to match misspelling in Yext API
 	Specialties *[]string `json:"specialities,omitempty"`
 
 	// Lists

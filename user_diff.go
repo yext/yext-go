@@ -2,10 +2,10 @@ package yext
 
 import "reflect"
 
-// Diff calculates the differences betwee a base User (a) and a proposed set of
+// Diff calculates the differences between a base User (a) and a proposed set of
 // changes represented by a second User (b). The diffing logic will ignore fields in
-// (b) location that aren't set (nil).  This characteristic makes the function ideal
-// for calculating the minimal PUT required to up date an object via the API.
+// (b) that aren't set (nil).  This characteristic makes the function ideal
+// for calculating the minimal PUT required to update an object via the API.
 func (a *User) Diff(b *User) (d *User, diff bool) {
 	diff, d = false, &User{Id: String(a.GetId())}
 

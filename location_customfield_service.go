@@ -250,7 +250,7 @@ func (c *LocationCustomFieldManager) MustUnsetOption(fieldName string, optionNam
 }
 
 // TODO: Why does this return a location?
-// TODO: Should we validate the the type we received matches the type of the field?  Probably.
+// TODO: Should we validate that the type we received matches the type of the field?  Probably.
 func (c *LocationCustomFieldManager) Set(name string, value CustomFieldValue, loc *Location) (*Location, error) {
 	field, err := c.CustomField(name)
 	if err != nil {

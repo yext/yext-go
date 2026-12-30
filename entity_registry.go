@@ -73,7 +73,7 @@ func (r *EntityRegistry) ToSpecifiedEntityType(entity interface{}, entityType En
 	)
 	entityObj, err := registry.Initialize(string(entityType))
 	if err != nil {
-		// Unable to create an instace of entityType, use RawEntity instead
+		// Unable to create an instance of entityType, use RawEntity instead
 		entityObj = &RawEntity{}
 	}
 
